@@ -1,0 +1,261 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(90deg, #007BFF, #00E676);
+}
+
+header{
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  background: linear-gradient(90deg, #007BFF, #00E676);
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+
+.navbar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 97%;
+  margin: 0;
+  padding: 12px 20px;
+  color: #fff;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    width: 140px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+.btn-logout {
+    background: white;
+    color: #007BFF;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-logout:hover {
+    background: #f0f0f0;
+}
+
+main.container{ 
+  margin: 50px;
+}
+
+/*Tabla READ*/
+.table-wrap{
+  background:#fff;
+  border-radius:16px;
+  box-shadow:0 10px 25px rgba(0,0,0,.08);
+  padding:18px;
+  overflow:auto;       
+}
+.table-title{
+  margin:0 0 12px 2px;
+  font-size:22px;
+  font-weight:800;
+}
+.table-read{
+  width:100%;
+  border-collapse:collapse;
+  border-radius:12px;
+  overflow:hidden;
+}
+.table-read thead th{
+  background:#007BFF;
+  color:#fff;
+  text-align:left;
+  padding:12px 14px;
+  font-weight:700;
+  white-space:nowrap;
+}
+.table-read tbody td{
+  padding:12px 14px;
+  border-top:1px solid #ECEFF3;
+  vertical-align:top;
+}
+
+.table-read tbody tr:nth-child(odd){
+    background:#FFFFFF
+}
+
+.table-read tbody tr:nth-child(even){
+    background:#F8F9FA
+}
+
+.actions{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+}
+
+.btn{ 
+    display:inline-block; 
+    padding:8px 12px; 
+    border-radius:10px; 
+    font-weight:700; 
+    text-decoration:none; 
+}
+
+.btn:active{ 
+    transform:translateY(1px) 
+}
+
+.btn-primary{ 
+    background:#007BFF; 
+    color:#fff 
+}
+
+.btn-danger{ 
+    background:#FF4C4C;
+    color:#fff }
+
+.btn-success{ 
+    background:#00E676; 
+    color:#0b3b22 
+}
+
+
+.table-footer{ margin-top:14px;
+    display:flex;
+    justify-content:flex-start
+}
+
+/*CREATE FORM*/
+.card{
+  background:#fff;
+  border-radius:16px;
+  box-shadow:0 10px 25px rgba(0,0,0,.08);
+  padding:22px;
+}
+
+.card-title{
+  margin:0 0 10px;
+  font-size:26px;
+  font-weight:800;
+}
+
+.form-grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:16px 18px;
+}
+@media (max-width: 768px){
+  .form-grid{ grid-template-columns: 1fr; }
+}
+
+.form-group{ display:flex; flex-direction:column }
+.form-group label{
+  font-weight:600;
+  margin-bottom:6px;
+}
+.form-group .hint{
+  margin-top:6px;
+  font-size:.85rem;
+  color:#6C757D;
+}
+
+input, select{
+  width:90%;
+  padding:12px 14px;
+  border:1px solid #e1e6eb;
+  border-radius:10px;
+  outline:none;
+  background:#fff;
+}
+input:focus, select:focus{
+  border-color:#007BFF;
+  box-shadow:0 0 0 3px rgba(0,123,255,.12);
+}
+
+.form-actions{
+  display:flex;
+  gap:12px;
+  margin-top:16px;
+}
+
+
+/*DELETE / CONFIRM*/
+.confirm-card{
+  background:#fff;
+  border-radius:16px;
+  box-shadow:0 10px 25px rgba(0,0,0,.08);
+  padding:26px;
+}
+
+.confirm-head{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  margin-bottom:6px;
+}
+
+.confirm-title{
+  margin:0;
+  font-size:24px;
+  font-weight:800;
+}
+
+.confirm-sub{
+  margin:6px 0 16px;
+  color: var(--muted, #6C757D);
+}
+
+.icon-plate{
+  width:56px;
+  height:56px;
+  display:grid;
+  place-items:center;
+  border-radius:14px;
+  background:#fff2f2;
+  border:1px solid #ffd6d6;
+}
+
+.confirm-data{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px 16px;
+  margin:12px 0 18px;
+  padding:12px;
+  background:#fafbfc;
+  border-radius:12px;
+  border:1px solid #edf0f3;
+}
+.confirm-data b{ font-weight:700; color:#2b2f33; }
+
+@media (max-width: 720px){
+  .confirm-data{ grid-template-columns:1fr; }
+}
+
+.confirm-actions{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
